@@ -10,4 +10,4 @@ jobs:
         node-version: ['18', '20']
 
     steps:
-      - run: echo "Active Node.js version: ${{ matrix.node-version }}"
+      - run: 'echo "Active Node.js version: ${{ matrix.node-version }}"'
